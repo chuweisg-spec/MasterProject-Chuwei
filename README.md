@@ -321,29 +321,7 @@ The default mode is a dry run. It writes a cleanup manifest and report but does 
 - Full simulation requires a local MATLAB/Simulink installation and MATLAB Engine for Python.
 - The Python-only analysis scripts are designed to work from existing CSV/JSON evidence and should not mutate input CSV files.
 - Simulation results can depend on local MATLAB/Simulink version, solver settings, and MATLAB Engine configuration.
-- The project conclusions should be read together with `result_boundaries.md` and `final_claim_evidence_matrix.md`.
 
-## Claims to avoid
-
-Do not describe this repository as proving any of the following:
-
-- certified hardware-level converter safety;
-- grid-code compliance;
-- formal safety guarantees;
-- fully online safety-aware control;
-- advanced AI / RL / neural / MPC controller deployment;
-- universal superiority of adaptive or data-driven scheduling;
-- monotonic safety improvement as `gamma` increases.
-
-The safer wording is:
-
-> This repository studies how a proxy-safety/conservativeness factor changes offline VSM `J/D` selection in a reduced-order model, revealing a proxy-dependent trade-off between frequency-dynamic performance and effort-related proxy metrics.
-
-## Suggested report title
-
-A suitable descriptive title for the project is:
-
-**Proxy-Safety-Factor-Aware Offline VSM Inertia–Damping Scheduling in a Reduced-Order Low-Inertia Grid Model**
 
 ## License
 
