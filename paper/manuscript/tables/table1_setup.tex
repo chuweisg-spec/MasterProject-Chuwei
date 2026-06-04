@@ -1,0 +1,21 @@
+\begin{table}[t]
+\caption{Simulation and scheduling setup for the reduced-order offline proxy-safety-aware VSM study. The finite grid supports manuscript-scale comparisons only and does not establish hardware or grid-code safety.}
+\label{tab:setup}
+\centering
+\footnotesize
+\begin{tabular}{@{}p{0.36\linewidth}p{0.54\linewidth}@{}}
+\toprule
+Item & Value \\
+\midrule
+Model and workflow & Reduced-order VSM model with offline J/D scheduling and post-selection metric evaluation \\
+SCR values & 2, 3, 5, 10 \\
+Disturbance magnitudes & 0.02, 0.05, 0.1 \\
+Candidate J values & 0.02, 0.05, 0.1, 0.2 \\
+Candidate D values & 0.5, 1, 2, 4 \\
+Gamma values & 1, 1.1, 1.25, 1.5, 2 \\
+Closed-loop sweep rows & 192 \\
+Gamma trade-off rows & 180 \\
+Gamma-sensitive selectors & \texttt{gamma\_effort\_budget}; \texttt{gamma\_pareto\_preference}; \texttt{gamma\_risk\_effort\_linear} \\
+\bottomrule
+\end{tabular}
+\end{table}

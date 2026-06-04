@@ -1,0 +1,6 @@
+weight_preset,w_rocof,w_nadir,w_settling,w_voltage,w_J,w_D,baseline_near_optimal_absolute_threshold,baseline_near_optimal_relative_threshold
+current,0.3,0.25,0.2,0.15,0.05,0.05,0.01,0.05
+no_effort,0.35,0.3,0.2,0.15,0.0,0.0,0.01,0.05
+balanced_effort,0.25,0.25,0.15,0.15,0.1,0.1,0.01,0.05
+high_effort,0.2,0.2,0.15,0.15,0.15,0.15,0.01,0.05
+d_effort_high,0.25,0.25,0.15,0.15,0.05,0.15,0.01,0.05

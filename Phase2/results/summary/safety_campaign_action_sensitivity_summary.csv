@@ -1,0 +1,97 @@
+controller_label,SCR,disturbance_mag,gamma_value_count,unique_selected_action_count,gamma_changed_action,unique_simulation_id_count,dynamic_performance_can_differ_across_gamma,duplicated_dynamic_response_note
+hard_min_violation,2.0,0.02,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+hard_min_violation,2.0,0.05,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+hard_min_violation,2.0,0.1,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+hard_min_violation,3.0,0.02,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+hard_min_violation,3.0,0.05,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+hard_min_violation,3.0,0.1,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+hard_min_violation,5.0,0.02,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+hard_min_violation,5.0,0.05,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+hard_min_violation,5.0,0.1,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+hard_min_violation,10.0,0.02,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+hard_min_violation,10.0,0.05,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+hard_min_violation,10.0,0.1,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+hard_best_performance,2.0,0.02,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+hard_best_performance,2.0,0.05,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+hard_best_performance,2.0,0.1,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+hard_best_performance,3.0,0.02,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+hard_best_performance,3.0,0.05,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+hard_best_performance,3.0,0.1,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+hard_best_performance,5.0,0.02,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+hard_best_performance,5.0,0.05,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+hard_best_performance,5.0,0.1,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+hard_best_performance,10.0,0.02,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+hard_best_performance,10.0,0.05,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+hard_best_performance,10.0,0.1,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+soft_penalty_1,2.0,0.02,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+soft_penalty_1,2.0,0.05,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+soft_penalty_1,2.0,0.1,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+soft_penalty_1,3.0,0.02,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+soft_penalty_1,3.0,0.05,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+soft_penalty_1,3.0,0.1,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+soft_penalty_1,5.0,0.02,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+soft_penalty_1,5.0,0.05,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+soft_penalty_1,5.0,0.1,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+soft_penalty_1,10.0,0.02,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+soft_penalty_1,10.0,0.05,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+soft_penalty_1,10.0,0.1,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+nominal_fixed,2.0,0.02,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+nominal_fixed,2.0,0.05,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+nominal_fixed,2.0,0.1,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+nominal_fixed,3.0,0.02,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+nominal_fixed,3.0,0.05,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+nominal_fixed,3.0,0.1,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+nominal_fixed,5.0,0.02,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+nominal_fixed,5.0,0.05,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+nominal_fixed,5.0,0.1,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+nominal_fixed,10.0,0.02,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+nominal_fixed,10.0,0.05,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+nominal_fixed,10.0,0.1,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+best_fixed_performance,2.0,0.02,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+best_fixed_performance,2.0,0.05,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+best_fixed_performance,2.0,0.1,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+best_fixed_performance,3.0,0.02,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+best_fixed_performance,3.0,0.05,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+best_fixed_performance,3.0,0.1,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+best_fixed_performance,5.0,0.02,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+best_fixed_performance,5.0,0.05,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+best_fixed_performance,5.0,0.1,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+best_fixed_performance,10.0,0.02,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+best_fixed_performance,10.0,0.05,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+best_fixed_performance,10.0,0.1,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+best_fixed_safe,2.0,0.02,5,2,true,2,true,"Dynamic performance can differ across gamma only where selected J,D map to different reused simulation IDs."
+best_fixed_safe,2.0,0.05,5,2,true,2,true,"Dynamic performance can differ across gamma only where selected J,D map to different reused simulation IDs."
+best_fixed_safe,2.0,0.1,5,2,true,2,true,"Dynamic performance can differ across gamma only where selected J,D map to different reused simulation IDs."
+best_fixed_safe,3.0,0.02,5,2,true,2,true,"Dynamic performance can differ across gamma only where selected J,D map to different reused simulation IDs."
+best_fixed_safe,3.0,0.05,5,2,true,2,true,"Dynamic performance can differ across gamma only where selected J,D map to different reused simulation IDs."
+best_fixed_safe,3.0,0.1,5,2,true,2,true,"Dynamic performance can differ across gamma only where selected J,D map to different reused simulation IDs."
+best_fixed_safe,5.0,0.02,5,2,true,2,true,"Dynamic performance can differ across gamma only where selected J,D map to different reused simulation IDs."
+best_fixed_safe,5.0,0.05,5,2,true,2,true,"Dynamic performance can differ across gamma only where selected J,D map to different reused simulation IDs."
+best_fixed_safe,5.0,0.1,5,2,true,2,true,"Dynamic performance can differ across gamma only where selected J,D map to different reused simulation IDs."
+best_fixed_safe,10.0,0.02,5,2,true,2,true,"Dynamic performance can differ across gamma only where selected J,D map to different reused simulation IDs."
+best_fixed_safe,10.0,0.05,5,2,true,2,true,"Dynamic performance can differ across gamma only where selected J,D map to different reused simulation IDs."
+best_fixed_safe,10.0,0.1,5,2,true,2,true,"Dynamic performance can differ across gamma only where selected J,D map to different reused simulation IDs."
+oracle_safe_per_case,2.0,0.02,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+oracle_safe_per_case,2.0,0.05,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+oracle_safe_per_case,2.0,0.1,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+oracle_safe_per_case,3.0,0.02,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+oracle_safe_per_case,3.0,0.05,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+oracle_safe_per_case,3.0,0.1,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+oracle_safe_per_case,5.0,0.02,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+oracle_safe_per_case,5.0,0.05,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+oracle_safe_per_case,5.0,0.1,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+oracle_safe_per_case,10.0,0.02,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+oracle_safe_per_case,10.0,0.05,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+oracle_safe_per_case,10.0,0.1,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+unconstrained_oracle_per_case,2.0,0.02,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+unconstrained_oracle_per_case,2.0,0.05,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+unconstrained_oracle_per_case,2.0,0.1,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+unconstrained_oracle_per_case,3.0,0.02,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+unconstrained_oracle_per_case,3.0,0.05,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+unconstrained_oracle_per_case,3.0,0.1,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+unconstrained_oracle_per_case,5.0,0.02,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+unconstrained_oracle_per_case,5.0,0.05,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+unconstrained_oracle_per_case,5.0,0.1,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+unconstrained_oracle_per_case,10.0,0.02,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+unconstrained_oracle_per_case,10.0,0.05,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.
+unconstrained_oracle_per_case,10.0,0.1,5,1,false,1,false,Dynamic performance is identical across gamma because all rows reuse the same selected action and simulation ID.

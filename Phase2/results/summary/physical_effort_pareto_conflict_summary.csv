@@ -1,0 +1,37 @@
+SCR,disturbance_mag,physical_effort_proxy,candidate_count,pareto_front_size,best_performance_action,best_dynamic_safety_action,lowest_physical_effort_action,best_dynamic_safety_equals_lowest_physical_effort,best_performance_equals_best_dynamic_safety,correlation_physical_effort_rocof_abs_max,correlation_physical_effort_performance_score,conflict_flag,notes
+2.0,0.02,max_current_proxy,16,5,"(0.1, 4)","(0.2, 4)","(0.2, 0.5)",false,false,0.7531333753215104,0.3286351615202306,false,This proxy does not show the normalized-effort conflict direction.
+2.0,0.02,max_apparent_power_proxy,16,5,"(0.1, 4)","(0.2, 4)","(0.2, 0.5)",false,false,0.7531333694641322,0.3286351586750052,false,This proxy does not show the normalized-effort conflict direction.
+2.0,0.02,post_disturbance_effort_energy_proxy,16,11,"(0.1, 4)","(0.2, 4)","(0.02, 0.5)",false,false,-0.5939725627427622,-0.6006031227110835,true,Lower physical effort is associated with worse RoCoF and/or worse performance.
+2.0,0.05,max_current_proxy,16,4,"(0.2, 4)","(0.2, 4)","(0.2, 0.5)",false,true,0.8228622668104673,0.3203899468161785,false,This proxy does not show the normalized-effort conflict direction.
+2.0,0.05,max_apparent_power_proxy,16,4,"(0.2, 4)","(0.2, 4)","(0.2, 0.5)",false,true,0.8228622644861754,0.32038994514546226,false,This proxy does not show the normalized-effort conflict direction.
+2.0,0.05,post_disturbance_effort_energy_proxy,16,12,"(0.2, 4)","(0.2, 4)","(0.02, 0.5)",false,true,-0.5166262234856276,-0.5412782680333237,true,Lower physical effort is associated with worse RoCoF and/or worse performance.
+2.0,0.1,max_current_proxy,16,4,"(0.2, 4)","(0.2, 4)","(0.2, 0.5)",false,true,,,false,This proxy does not show the normalized-effort conflict direction.
+2.0,0.1,max_apparent_power_proxy,16,4,"(0.2, 4)","(0.2, 4)","(0.2, 0.5)",false,true,,,false,This proxy does not show the normalized-effort conflict direction.
+2.0,0.1,post_disturbance_effort_energy_proxy,16,11,"(0.2, 4)","(0.2, 4)","(0.02, 0.5)",false,true,-0.47084984356324877,-0.4342198274358392,true,Lower physical effort is associated with worse RoCoF and/or worse performance.
+3.0,0.02,max_current_proxy,16,5,"(0.1, 4)","(0.2, 4)","(0.2, 0.5)",false,false,0.7532440510330919,0.4634450242758383,false,This proxy does not show the normalized-effort conflict direction.
+3.0,0.02,max_apparent_power_proxy,16,5,"(0.1, 4)","(0.2, 4)","(0.2, 0.5)",false,false,0.753244045798335,0.46344502246633756,false,This proxy does not show the normalized-effort conflict direction.
+3.0,0.02,post_disturbance_effort_energy_proxy,16,10,"(0.1, 4)","(0.2, 4)","(0.02, 0.5)",false,false,-0.6527629480194441,-0.6609109063407964,true,Lower physical effort is associated with worse RoCoF and/or worse performance.
+3.0,0.05,max_current_proxy,16,4,"(0.2, 4)","(0.2, 4)","(0.2, 0.5)",false,true,0.8227947058654235,0.3726311763819806,false,This proxy does not show the normalized-effort conflict direction.
+3.0,0.05,max_apparent_power_proxy,16,4,"(0.2, 4)","(0.2, 4)","(0.2, 0.5)",false,true,0.8227947038098394,0.3726311749621724,false,This proxy does not show the normalized-effort conflict direction.
+3.0,0.05,post_disturbance_effort_energy_proxy,16,10,"(0.2, 4)","(0.2, 4)","(0.02, 0.5)",false,true,-0.5978631869238438,-0.4560349236887979,true,Lower physical effort is associated with worse RoCoF and/or worse performance.
+3.0,0.1,max_current_proxy,16,4,"(0.2, 4)","(0.2, 4)","(0.2, 0.5)",false,true,,,false,This proxy does not show the normalized-effort conflict direction.
+3.0,0.1,max_apparent_power_proxy,16,4,"(0.2, 4)","(0.2, 4)","(0.2, 0.5)",false,true,,,false,This proxy does not show the normalized-effort conflict direction.
+3.0,0.1,post_disturbance_effort_energy_proxy,16,9,"(0.2, 4)","(0.2, 4)","(0.02, 0.5)",false,true,-0.5567313599020189,-0.3577045052339438,true,Lower physical effort is associated with worse RoCoF and/or worse performance.
+5.0,0.02,max_current_proxy,16,5,"(0.1, 4)","(0.2, 4)","(0.2, 0.5)",false,false,0.7534121938630393,0.47396539269545457,false,This proxy does not show the normalized-effort conflict direction.
+5.0,0.02,max_apparent_power_proxy,16,5,"(0.1, 4)","(0.2, 4)","(0.2, 0.5)",false,false,0.7534121895320475,0.4739653905736332,false,This proxy does not show the normalized-effort conflict direction.
+5.0,0.02,post_disturbance_effort_energy_proxy,16,10,"(0.1, 4)","(0.2, 4)","(0.02, 0.5)",false,false,-0.6714198191861297,-0.5081272151674499,true,Lower physical effort is associated with worse RoCoF and/or worse performance.
+5.0,0.05,max_current_proxy,16,4,"(0.2, 4)","(0.2, 4)","(0.2, 0.5)",false,true,0.8226946311127709,0.3822312177702225,false,This proxy does not show the normalized-effort conflict direction.
+5.0,0.05,max_apparent_power_proxy,16,4,"(0.2, 4)","(0.2, 4)","(0.2, 0.5)",false,true,0.8226946294080553,0.3822312165887735,false,This proxy does not show the normalized-effort conflict direction.
+5.0,0.05,post_disturbance_effort_energy_proxy,16,10,"(0.2, 4)","(0.2, 4)","(0.02, 0.5)",false,true,-0.644969239425156,-0.3071338070673062,true,Lower physical effort is associated with worse RoCoF and/or worse performance.
+5.0,0.1,max_current_proxy,16,5,"(0.1, 4)","(0.2, 4)","(0.2, 0.5)",false,false,,,false,This proxy does not show the normalized-effort conflict direction.
+5.0,0.1,max_apparent_power_proxy,16,5,"(0.1, 4)","(0.2, 4)","(0.2, 0.5)",false,false,,,false,This proxy does not show the normalized-effort conflict direction.
+5.0,0.1,post_disturbance_effort_energy_proxy,16,9,"(0.1, 4)","(0.2, 4)","(0.02, 0.5)",false,false,-0.6110024887766219,-0.22600559062914696,true,Lower physical effort is associated with worse RoCoF and/or worse performance.
+10.0,0.02,max_current_proxy,16,5,"(0.1, 4)","(0.2, 4)","(0.2, 0.5)",false,false,0.7536652953069614,0.4838117393503464,false,This proxy does not show the normalized-effort conflict direction.
+10.0,0.02,max_apparent_power_proxy,16,5,"(0.1, 4)","(0.2, 4)","(0.2, 0.5)",false,false,0.7536652922787009,0.4838117378653157,false,This proxy does not show the normalized-effort conflict direction.
+10.0,0.02,post_disturbance_effort_energy_proxy,16,9,"(0.1, 4)","(0.2, 4)","(0.02, 1)",false,false,-0.6447656587616342,-0.37846090496595974,true,Lower physical effort is associated with worse RoCoF and/or worse performance.
+10.0,0.05,max_current_proxy,16,4,"(0.2, 4)","(0.2, 4)","(0.2, 0.5)",false,true,0.8225497776703485,0.3898834398780459,false,This proxy does not show the normalized-effort conflict direction.
+10.0,0.05,max_apparent_power_proxy,16,4,"(0.2, 4)","(0.2, 4)","(0.2, 0.5)",false,true,0.8225497764739771,0.3898834390096601,false,This proxy does not show the normalized-effort conflict direction.
+10.0,0.05,post_disturbance_effort_energy_proxy,16,8,"(0.2, 4)","(0.2, 4)","(0.02, 1)",false,true,-0.6450843516301362,-0.16241559036702077,true,Lower physical effort is associated with worse RoCoF and/or worse performance.
+10.0,0.1,max_current_proxy,16,4,"(0.2, 4)","(0.2, 4)","(0.2, 0.5)",false,true,0.808124726882225,0.3520317691204558,false,This proxy does not show the normalized-effort conflict direction.
+10.0,0.1,max_apparent_power_proxy,16,4,"(0.2, 4)","(0.2, 4)","(0.2, 0.5)",false,true,0.8081247261966636,0.3520317685868877,false,This proxy does not show the normalized-effort conflict direction.
+10.0,0.1,post_disturbance_effort_energy_proxy,16,7,"(0.2, 4)","(0.2, 4)","(0.02, 1)",false,true,-0.6195231106234377,-0.09201405740409,true,Lower physical effort is associated with worse RoCoF and/or worse performance.

@@ -1,0 +1,29 @@
+\begin{table*}[t]
+\caption{Appendix Table A surrogate robustness summary. The consistency evidence is bounded offline robustness only; it is not deployable AI control, online certification, or hardware/grid-code safety evidence.}
+\label{tab:surrogate_robustness}
+\centering
+\scriptsize
+\begin{tabular}{@{}p{0.28\textwidth}p{0.34\textwidth}r r r@{}}
+\toprule
+Validation protocol & Model config & Rows & Trade-off direction preserved & Proxy support preserved \\
+\midrule
+\texttt{leave\_one\_disturbance\_out} & \texttt{extra\_trees\_\_base\_features} & 3 & 3/3 & 3/3 \\
+\texttt{leave\_one\_disturbance\_out} & \texttt{extra\_trees\_\_base\_plus\_effort\_features} & 3 & 3/3 & 3/3 \\
+\texttt{leave\_one\_disturbance\_out} & \texttt{knn\_baseline\_\_base\_features} & 3 & 3/3 & 3/3 \\
+\texttt{leave\_one\_disturbance\_out} & \texttt{random\_forest\_\_base\_features} & 3 & 3/3 & 3/3 \\
+\texttt{leave\_one\_disturbance\_out} & \texttt{random\_forest\_\_base\_plus\_effort\_features} & 3 & 3/3 & 3/3 \\
+\texttt{leave\_one\_scenario\_out} & \texttt{extra\_trees\_\_base\_features} & 3 & 3/3 & 3/3 \\
+\texttt{leave\_one\_scenario\_out} & \texttt{extra\_trees\_\_base\_plus\_effort\_features} & 3 & 3/3 & 3/3 \\
+\texttt{leave\_one\_scenario\_out} & \texttt{knn\_baseline\_\_base\_features} & 3 & 3/3 & 3/3 \\
+\texttt{leave\_one\_scenario\_out} & \texttt{random\_forest\_\_base\_features} & 3 & 3/3 & 3/3 \\
+\texttt{leave\_one\_scenario\_out} & \texttt{random\_forest\_\_base\_plus\_effort\_features} & 3 & 3/3 & 3/3 \\
+\texttt{leave\_one\_scr\_out} & \texttt{extra\_trees\_\_base\_features} & 3 & 3/3 & 3/3 \\
+\texttt{leave\_one\_scr\_out} & \texttt{extra\_trees\_\_base\_plus\_effort\_features} & 3 & 3/3 & 3/3 \\
+\texttt{leave\_one\_scr\_out} & \texttt{knn\_baseline\_\_base\_features} & 3 & 3/3 & 3/3 \\
+\texttt{leave\_one\_scr\_out} & \texttt{random\_forest\_\_base\_features} & 3 & 3/3 & 3/3 \\
+\texttt{leave\_one\_scr\_out} & \texttt{random\_forest\_\_base\_plus\_effort\_features} & 3 & 3/3 & 3/3 \\
+\midrule
+All protocols & All listed configs & 45 & 45/45 & 45/45 \\
+\bottomrule
+\end{tabular}
+\end{table*}

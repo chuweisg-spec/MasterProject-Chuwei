@@ -1,0 +1,2 @@
+summary_rows,success_rows,action_rows,expected_action_rows,per_case_action_logs,expected_per_case_action_logs,integrity_status,integrity_message
+24,24,240,240,24,24,pass,All Step 18 integrity checks passed.

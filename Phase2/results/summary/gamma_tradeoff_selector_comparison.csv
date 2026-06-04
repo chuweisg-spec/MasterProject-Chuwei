@@ -1,0 +1,16 @@
+selector_type,gamma,mean_performance_score,mean_total_violation_severity,safe_case_ratio,mean_normalized_control_effort,action_change_rate_vs_gamma_1,risk_effort_and_pareto_identical_actions_this_gamma,risk_effort_and_pareto_identical_actions_all_groups,effort_budget_more_conservative_than_smoothers,effort_budget_performance_cost_vs_smoothers,effort_budget_safety_ratio_advantage_vs_smoothers,effort_budget_overly_conservative_flag,comparison_note
+gamma_effort_budget,1.0,0.10830795468126102,0.5414838574639967,0.6666666666666666,0.9074074074074074,0.0,true,true,false,5.30273075848714e-05,0.0,false,Effort-budget is not lower-effort than the smoother selectors.
+gamma_effort_budget,1.1,0.1512392037516208,2.3868781168110824,0.3333333333333333,0.4365079365079367,1.0,true,true,true,0.03838628846420483,0.0,true,Effort-budget is lower-effort with worse mean score and no safe-ratio advantage over smoother selectors.
+gamma_effort_budget,1.25,0.1512392037516208,2.8032705872853207,0.3333333333333333,0.4365079365079367,1.0,true,true,true,0.03109983452562355,0.0,true,Effort-budget is lower-effort with worse mean score and no safe-ratio advantage over smoother selectors.
+gamma_effort_budget,1.5,0.1512392037516208,3.4972580380757186,0.3333333333333333,0.4365079365079367,1.0,true,true,true,0.007787087815262744,0.0,true,Effort-budget is lower-effort with worse mean score and no safe-ratio advantage over smoother selectors.
+gamma_effort_budget,2.0,0.1512392037516208,4.885232939656514,0.3333333333333333,0.4365079365079367,1.0,true,true,false,-0.007135843853734308,0.08333333333333331,false,Effort-budget is not lower-effort than the smoother selectors.
+gamma_pareto_preference,1.0,0.10825492737367615,0.7706584239155442,0.6666666666666666,0.8842592592592592,0.0,true,true,,,,,
+gamma_pareto_preference,1.1,0.11285291528741598,1.8543888505253563,0.3333333333333333,0.6964285714285715,0.5,true,true,,,,,
+gamma_pareto_preference,1.25,0.12013936922599726,2.371118317726238,0.3333333333333333,0.601851851851852,0.8333333333333334,true,true,,,,,
+gamma_pareto_preference,1.5,0.14345211593635807,3.461373045630656,0.3333333333333333,0.46031746031746046,1.0,true,true,,,,,
+gamma_pareto_preference,2.0,0.15837504760535512,4.890592722873407,0.25,0.4246031746031747,1.0,true,true,,,,,
+gamma_risk_effort_linear,1.0,0.10825492737367615,0.7706584239155442,0.6666666666666666,0.8842592592592592,0.0,true,true,,,,,
+gamma_risk_effort_linear,1.1,0.11285291528741598,1.8543888505253563,0.3333333333333333,0.6964285714285715,0.5,true,true,,,,,
+gamma_risk_effort_linear,1.25,0.12013936922599726,2.371118317726238,0.3333333333333333,0.601851851851852,0.8333333333333334,true,true,,,,,
+gamma_risk_effort_linear,1.5,0.14345211593635807,3.461373045630656,0.3333333333333333,0.46031746031746046,1.0,true,true,,,,,
+gamma_risk_effort_linear,2.0,0.15837504760535512,4.890592722873407,0.25,0.4246031746031747,1.0,true,true,,,,,

@@ -1,0 +1,2 @@
+SCR,disturbance_mag,best_J,best_D,best_score,baseline_J,baseline_D,baseline_score,baseline_regret,baseline_near_optimal_flag
+2.0,0.02,0.2,4.0,0.1000121021601587,0.1,2.0,0.10549585717125429,0.00548375501109559,True

@@ -1,0 +1,61 @@
+weight_preset,SCR,disturbance_mag,best_J,best_D,best_score,baseline_score,baseline_regret,baseline_near_optimal_flag,best_params_changed_from_current,notes
+current,2.0,0.02,0.1,4.0,0.09117788063448228,0.10549585717125429,0.014317976536772012,False,False,reference current objective
+current,2.0,0.05,0.2,4.0,0.11675108990580156,0.17118015241707668,0.05442906251127512,False,False,reference current objective
+current,2.0,0.1,0.2,4.0,0.1314835461751105,0.14043235828356646,0.008948812108455967,True,False,reference current objective; baseline near optimal under this preset
+current,3.0,0.02,0.1,4.0,0.09192397022077578,0.10687407160391307,0.014950101383137293,False,False,reference current objective
+current,3.0,0.05,0.2,4.0,0.10000049339593019,0.1929918891407901,0.09299139574485991,False,False,reference current objective
+current,3.0,0.1,0.2,4.0,0.12832537476923733,0.14104949432348193,0.0127241195542446,False,False,reference current objective
+current,5.0,0.02,0.1,4.0,0.09313651577546948,0.11407497706076725,0.020938461285297763,False,False,reference current objective
+current,5.0,0.05,0.2,4.0,0.10000000282116822,0.19835569426971797,0.09835569144854975,False,False,reference current objective
+current,5.0,0.1,0.1,4.0,0.1261269713616694,0.14987363116606803,0.023746659804398634,False,False,reference current objective
+current,10.0,0.02,0.1,4.0,0.09437319791600207,0.124560080154174,0.030186882238171925,False,False,reference current objective
+current,10.0,0.05,0.2,4.0,0.10048433649738867,0.20649483421564863,0.10601049771825996,False,False,reference current objective
+current,10.0,0.1,0.2,4.0,0.12527574901107852,0.16348740521299146,0.03821165620191294,False,False,reference current objective
+no_effort,2.0,0.02,0.2,4.0,1.2102160158693406e-05,0.07358520920751155,0.07357310704735286,False,True,best params changed vs current objective
+no_effort,2.0,0.05,0.2,4.0,0.01675108990580156,0.14279663534356737,0.1260455454377658,False,False,same best params as current objective
+no_effort,2.0,0.1,0.2,4.0,0.03148354617511048,0.11094741110036463,0.07946386492525415,False,False,same best params as current objective
+no_effort,3.0,0.02,0.2,4.0,4.655480237209159e-07,0.07508611818797857,0.07508565263995486,False,True,best params changed vs current objective
+no_effort,3.0,0.05,0.2,4.0,4.933959301797996e-07,0.1648157691892903,0.16481527579336014,False,False,same best params as current objective
+no_effort,3.0,0.1,0.2,4.0,0.028325374769237313,0.11168576383771985,0.08336038906848253,False,False,same best params as current objective
+no_effort,5.0,0.02,0.2,4.0,2.6368085520121417e-09,0.08250160861757244,0.08250160598076389,False,True,best params changed vs current objective
+no_effort,5.0,0.05,0.2,4.0,2.8211682257773822e-09,0.1702429230491749,0.1702429202280067,False,False,same best params as current objective
+no_effort,5.0,0.1,0.2,4.0,0.026763299052687636,0.12072768976436282,0.09396439071167519,False,True,best params changed vs current objective
+no_effort,10.0,0.02,0.2,4.0,0.00044294381604925064,0.09303394858850644,0.09259100477245719,False,True,best params changed vs current objective
+no_effort,10.0,0.05,0.2,4.0,0.000484336497388652,0.17863451416987672,0.17815017767248806,False,False,same best params as current objective
+no_effort,10.0,0.1,0.2,4.0,0.025275749011078506,0.13438786605432165,0.10911211704324314,False,False,same best params as current objective
+balanced_effort,2.0,0.02,0.1,2.0,0.14601912481376117,0.14601912481376117,0.0,True,True,best params changed vs current objective; baseline near optimal under this preset
+balanced_effort,2.0,0.05,0.1,4.0,0.18423298278832392,0.19704667306343,0.012813690275106066,False,True,best params changed vs current objective
+balanced_effort,2.0,0.1,0.1,2.0,0.1734349421467199,0.1734349421467199,0.0,True,True,best params changed vs current objective; baseline near optimal under this preset
+balanced_effort,3.0,0.02,0.1,2.0,0.14739845484519576,0.14739845484519576,0.0,True,True,best params changed vs current objective; baseline near optimal under this preset
+balanced_effort,3.0,0.05,0.2,4.0,0.20000049339593018,0.2138773738160431,0.013876880420112925,False,False,same best params as current objective
+balanced_effort,3.0,0.1,0.1,2.0,0.174323806999173,0.174323806999173,0.0,True,True,best params changed vs current objective; baseline near optimal under this preset
+balanced_effort,5.0,0.02,0.1,2.0,0.15460101436165413,0.15460101436165413,0.0,True,True,best params changed vs current objective; baseline near optimal under this preset
+balanced_effort,5.0,0.05,0.2,4.0,0.20000000282116825,0.21964078188421493,0.019640779063046676,False,False,same best params as current objective
+balanced_effort,5.0,0.1,0.1,2.0,0.18339428885735742,0.18339428885735742,0.0,True,True,best params changed vs current objective; baseline near optimal under this preset
+balanced_effort,10.0,0.02,0.1,4.0,0.16409373885848477,0.16508851497548005,0.0009947761169952773,True,False,same best params as current objective; baseline near optimal under this preset
+balanced_effort,10.0,0.05,0.1,4.0,0.17965725794003945,0.2288295990056068,0.04917234106556734,False,True,best params changed vs current objective
+balanced_effort,10.0,0.1,0.1,4.0,0.18905951527242337,0.1973485055043454,0.008288990231922033,True,True,best params changed vs current objective; baseline near optimal under this preset
+high_effort,2.0,0.02,0.1,2.0,0.17792977277750388,0.17792977277750388,0.0,True,True,best params changed vs current objective; baseline near optimal under this preset
+high_effort,2.0,0.05,0.05,2.0,0.22274552481388935,0.22543019013693927,0.002684665323049923,True,True,best params changed vs current objective; baseline near optimal under this preset
+high_effort,2.0,0.1,0.1,2.0,0.20291988932992172,0.20291988932992172,0.0,True,True,best params changed vs current objective; baseline near optimal under this preset
+high_effort,3.0,0.02,0.1,2.0,0.17918640826113022,0.17918640826113022,0.0,True,True,best params changed vs current objective; baseline near optimal under this preset
+high_effort,3.0,0.05,0.05,2.0,0.23777668859563578,0.24205349376754284,0.0042768051719070665,True,True,best params changed vs current objective; baseline near optimal under this preset
+high_effort,3.0,0.1,0.1,2.0,0.20368753748493504,0.20368753748493504,0.0,True,True,best params changed vs current objective; baseline near optimal under this preset
+high_effort,5.0,0.02,0.1,2.0,0.1861743828048489,0.1861743828048489,0.0,True,True,best params changed vs current objective; baseline near optimal under this preset
+high_effort,5.0,0.05,0.05,2.0,0.23892751011238436,0.24775355310475794,0.008826042992373578,True,True,best params changed vs current objective; baseline near optimal under this preset
+high_effort,5.0,0.1,0.05,2.0,0.2098116097534997,0.21254023025906263,0.0027286205055629398,True,True,best params changed vs current objective; baseline near optimal under this preset
+high_effort,10.0,0.02,0.05,2.0,0.18898520778690595,0.19661464654114758,0.00762943875424163,True,True,best params changed vs current objective; baseline near optimal under this preset
+high_effort,10.0,0.05,0.05,2.0,0.2410561792832001,0.25668991905137867,0.015633739768178556,False,True,best params changed vs current objective
+high_effort,10.0,0.1,0.05,2.0,0.21061061725849073,0.22644804466301516,0.01583742740452443,False,True,best params changed vs current objective
+d_effort_high,2.0,0.02,0.1,2.0,0.14522547402011038,0.14522547402011038,0.0,True,True,best params changed vs current objective; baseline near optimal under this preset
+d_effort_high,2.0,0.05,0.1,2.0,0.19625302226977917,0.19625302226977917,0.0,True,True,best params changed vs current objective; baseline near optimal under this preset
+d_effort_high,2.0,0.1,0.1,2.0,0.1726412913530691,0.1726412913530691,0.0,True,True,best params changed vs current objective; baseline near optimal under this preset
+d_effort_high,3.0,0.02,0.1,2.0,0.14660480405154494,0.14660480405154494,0.0,True,True,best params changed vs current objective; baseline near optimal under this preset
+d_effort_high,3.0,0.05,0.2,4.0,0.20000049339593018,0.21308372302239229,0.013083229626462106,False,False,same best params as current objective
+d_effort_high,3.0,0.1,0.1,2.0,0.1735301562055222,0.1735301562055222,0.0,True,True,best params changed vs current objective; baseline near optimal under this preset
+d_effort_high,5.0,0.02,0.1,2.0,0.1538073635680033,0.1538073635680033,0.0,True,True,best params changed vs current objective; baseline near optimal under this preset
+d_effort_high,5.0,0.05,0.2,4.0,0.20000000282116823,0.2188471310905641,0.018847128269395885,False,False,same best params as current objective
+d_effort_high,5.0,0.1,0.1,2.0,0.18260063806370663,0.18260063806370663,0.0,True,True,best params changed vs current objective; baseline near optimal under this preset
+d_effort_high,10.0,0.02,0.1,2.0,0.16429486418182926,0.16429486418182926,0.0,True,True,best params changed vs current objective; baseline near optimal under this preset
+d_effort_high,10.0,0.05,0.2,4.0,0.20048433649738864,0.228035948211956,0.027551611714567353,False,False,same best params as current objective
+d_effort_high,10.0,0.1,0.1,2.0,0.1965548547106946,0.1965548547106946,0.0,True,True,best params changed vs current objective; baseline near optimal under this preset

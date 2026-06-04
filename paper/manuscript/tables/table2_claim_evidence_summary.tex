@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\caption{Claim-to-evidence and claim-boundary summary for the reduced-order offline proxy-safety study. These claims do not assert hardware safety, grid-code safety, online certified control, or advanced AI control.}
+\label{tab:claim_evidence_summary}
+\centering
+\scriptsize
+\begin{tabular}{@{}p{0.24\textwidth}p{0.28\textwidth}p{0.28\textwidth}p{0.14\textwidth}@{}}
+\toprule
+Manuscript-level claim & Main evidence & Boundary or caveat & Strength \\
+\midrule
+Gamma affects dynamics only through selected J/D action. & Action-transition summary and pairwise gamma-vs-gamma-1 diagnostics. & Label-only gamma changes are not plant-dynamics changes. & Strong \\
+Gamma-sensitive selection changes J/D actions on the tested grid. & Selector-scenario action transition files. & Finite SCR, disturbance, gamma, J, and D grid only. & Strong \\
+Increasing gamma lowers selected D and normalized effort but worsens RoCoF/nadir metrics. & Endpoint trade-off results and dynamic-only summaries. & Offline selector- and scenario-dependent association, not monotonic safety improvement. & Strong \\
+RMS and energy proxies support the effort-side trade-off. & Proxy category relationship and proxy-slope summaries. & Reduced-order proxy evidence, not hardware validation. & Strong \\
+Peak magnitude proxies are caveats. & Proxy category support matrix. & Peak current and apparent-power magnitude proxies do not support a broad safety claim. & Strong \\
+Surrogate evidence is bounded offline robustness only. & Surrogate relationship consistency checks. & Not deployable AI control and not online controller validation. & Moderate \\
+\bottomrule
+\end{tabular}
+\end{table*}

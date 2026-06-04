@@ -1,0 +1,4 @@
+selector_type,scenario_count,action_change_rate,mean_unique_actions,mean_total_abs_delta_J,mean_total_abs_delta_D,most_common_first_action_change_gamma,dominant_action_jump_interval,mean_fraction_of_total_D_change_in_first_step,mean_fraction_of_total_D_change_in_largest_step,interpretation
+gamma_risk_effort_linear,12,1.0,2.3333333333333335,0.05833333333333333,2.0833333333333335,1.1,1->1.1,0.3333333333333333,0.9722222222222222,threshold_like
+gamma_effort_budget,12,1.0,2.0,0.06666666666666667,2.0,1.1,1->1.1,1.0,1.0,threshold_like
+gamma_pareto_preference,12,1.0,2.3333333333333335,0.05833333333333333,2.0833333333333335,1.1,1->1.1,0.3333333333333333,0.9722222222222222,threshold_like

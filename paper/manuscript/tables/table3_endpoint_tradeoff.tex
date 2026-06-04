@@ -1,0 +1,25 @@
+\begin{table}[t]
+\caption{Endpoint gamma trade-off summary from gamma=1 to gamma=2. For RoCoF, nadir deviation, settling time, and performance score, larger values are worse; these endpoint changes should not be interpreted as gamma improving safety.}
+\label{tab:endpoint_tradeoff}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}p{0.20\linewidth}r r r p{0.22\linewidth}@{}}
+\toprule
+Metric & $\gamma=1$ mean & $\gamma=2$ mean & $\Delta$ & Interpretation \\
+\midrule
+Selected $D$ & 4.000 & 1.944 & -2.056 & Lower selected damping \\
+Selected $J$ & 0.161 & 0.100 & -0.061 & Lower selected inertia \\
+Norm. effort & 0.892 & 0.429 & -0.463 & Lower action-effort proxy \\
+RoCoF max & 1.416 & 2.943 & +1.527 & Worse frequency dynamic metric \\
+Nadir dev. & 0.0111 & 0.0193 & +0.00829 & Worse frequency dynamic metric \\
+Freq. settling & 0.120 & 0.159 & +0.0384 & Slower settling metric \\
+Performance score & 0.108 & 0.156 & +0.0477 & Worse score metric \\
+\bottomrule
+\end{tabular}
+
+\emph{Note:} Display labels correspond to \texttt{selected\_D},
+\texttt{selected\_J}, \texttt{normalized\_control\_effort},
+\texttt{rocof\_abs\_max}, \texttt{nadir\_deviation},
+\texttt{settling\_time\_freq}, and \texttt{performance\_score}.
+\end{table}

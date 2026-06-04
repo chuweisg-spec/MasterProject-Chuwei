@@ -1,0 +1,13 @@
+feature_name,formula,source_columns,role,leakage_risk,notes
+SCR,source SCR,closed_loop_jd_sweep_summary.csv:SCR,operating_condition,low,Grid-strength input; not a simulated dynamic response metric.
+disturbance_mag,source disturbance_mag,closed_loop_jd_sweep_summary.csv:disturbance_mag,operating_condition,low,Disturbance magnitude input; not a simulated dynamic response metric.
+J,source J,closed_loop_jd_sweep_summary.csv:J,candidate_action,low,Candidate VSM inertia-like parameter.
+D,source D,closed_loop_jd_sweep_summary.csv:D,candidate_action,low,Candidate VSM damping parameter.
+Xg,1 / SCR,SCR,derived_operating_condition,low,Grid reactance proxy computed from SCR rather than copied from a response metric.
+interaction_SCR_D,SCR * D,SCR|D,interaction_feature,low,Captures damping dependence on grid strength.
+interaction_disturbance_D,disturbance_mag * D,disturbance_mag|D,interaction_feature,low,Captures damping dependence on disturbance size.
+interaction_J_D,J * D,J|D,interaction_feature,low,Action-only interaction; does not use response metrics.
+interaction_Xg_D,Xg * D,SCR|D,interaction_feature,low,Equivalent to D / SCR; useful for weak-grid damping interactions.
+normalized_J_position,(J - J_min) / (J_max - J_min),J,grid_relative_action_feature,low,Derived from candidate-grid bounds only.
+normalized_D_position,(D - D_min) / (D_max - D_min),D,grid_relative_action_feature,low,Derived from candidate-grid bounds only.
+normalized_control_effort,0.5 * (normalized_J_position + normalized_D_position),J|D,grid_relative_action_feature,medium,"Action-effort proxy, not a dynamic response metric; use with the explicit leakage caveat in the protocol."

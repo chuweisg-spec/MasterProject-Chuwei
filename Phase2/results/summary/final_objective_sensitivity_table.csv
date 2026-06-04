@@ -1,0 +1,6 @@
+weight_preset,cases_total,baseline_near_optimal_cases,baseline_near_optimal_fraction,best_D_0p5_count,best_D_1_count,best_D_2_count,best_D_4_count,best_D_6_count,best_D_8_count,best_D_other_count,dominant_best_D,interpretation
+current,12,1,0.08333333333333333,0,0,0,12,0,0,0,4.0,Performance-heavy weighting favors higher damping in this grid.
+no_effort,12,0,0.0,0,0,0,12,0,0,0,4.0,Performance-heavy weighting favors higher damping in this grid.
+balanced_effort,12,8,0.6666666666666666,0,0,6,6,0,0,0,2.0,High effort penalty makes the fixed baseline near-optimal in many cases.
+high_effort,12,10,0.8333333333333334,0,0,12,0,0,0,0,2.0,High effort penalty makes the fixed baseline near-optimal in many cases.
+d_effort_high,12,9,0.75,0,0,9,3,0,0,0,2.0,High effort penalty makes the fixed baseline near-optimal in many cases.

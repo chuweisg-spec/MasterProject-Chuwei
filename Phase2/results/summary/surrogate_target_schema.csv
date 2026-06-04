@@ -1,0 +1,12 @@
+target_name,source_file,source_columns,available,target_category,recommended_for_modeling,notes
+rocof_abs_max,closed_loop_jd_sweep_summary.csv,rocof_abs_max,true,safety_relevant_metric,true,Core dynamic frequency-response target; lower is generally better.
+nadir,closed_loop_jd_sweep_summary.csv,nadir,true,safety_relevant_metric,true,Frequency nadir target from the closed-loop sweep.
+nadir_deviation,closed_loop_jd_sweep_summary.csv,nadir_deviation,true,safety_relevant_metric,true,Optional frequency-nadir deviation target when present.
+settling_time_freq,closed_loop_jd_sweep_summary.csv,settling_time_freq,true,safety_relevant_metric,true,Frequency settling-time target.
+max_voltage_dev,closed_loop_jd_sweep_summary.csv,max_voltage_dev,true,safety_relevant_metric,true,Voltage-deviation target.
+performance_score,closed_loop_jd_sweep_summary.csv,performance_score|score,true,dynamic_performance,true,Standardized target name; sourced from score/performance_score when available.
+rms_post_disturbance_current_proxy,physical_effort_trace_metrics.csv,rms_post_disturbance_current_proxy,true,physical_effort_proxy,true,"Reduced-order RMS current proxy; not hardware current. Step 5H support_level=strong_support, paper_usage=main_claim."
+rms_post_disturbance_apparent_power_proxy,physical_effort_trace_metrics.csv,rms_post_disturbance_apparent_power_proxy,true,physical_effort_proxy,true,"Reduced-order RMS apparent-power proxy. Step 5H support_level=strong_support, paper_usage=main_claim."
+post_disturbance_effort_energy_proxy,physical_effort_trace_metrics.csv,post_disturbance_effort_energy_proxy,true,physical_effort_proxy,true,"Cumulative P/Q excursion energy proxy over the post-disturbance window. Step 5H support_level=strong_support, paper_usage=main_claim."
+max_current_proxy,physical_effort_trace_metrics.csv,max_current_proxy,true,physical_effort_proxy,false,"Reduced-order peak current proxy; Step 5H treats it as appendix/caveat evidence. Step 5H support_level=no_support, paper_usage=appendix_only."
+max_apparent_power_proxy,physical_effort_trace_metrics.csv,max_apparent_power_proxy,true,physical_effort_proxy,false,"Reduced-order peak apparent-power proxy; Step 5H treats it as appendix/caveat evidence. Step 5H support_level=no_support, paper_usage=appendix_only."

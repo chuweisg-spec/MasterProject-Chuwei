@@ -1,0 +1,4 @@
+physical_effort_proxy,total_groups,step5f_normalized_conflict_group_count,physical_conflict_group_count,normalized_effort_physical_proxy_correlation_overall,normalized_effort_proxy_positive_group_count,normalized_effort_proxy_negative_group_count,conflict_conclusion_holds_under_physical_proxy,conclusion,paper_claim_adjustment
+max_current_proxy,12,12,0,-1.2763823844230638e-05,0,9,false,weakened,Downgrade the paper claim: normalized J/D effort conflict does not carry over to this P/Q/V-derived effort proxy.
+max_apparent_power_proxy,12,12,0,-1.2744723425612566e-05,0,9,false,weakened,Downgrade the paper claim: normalized J/D effort conflict does not carry over to this P/Q/V-derived effort proxy.
+post_disturbance_effort_energy_proxy,12,12,12,0.2773372454508071,12,0,true,supported,"The normalized effort/RoCoF conflict is supported by this physical proxy, within reduced-order trace-derived limits."

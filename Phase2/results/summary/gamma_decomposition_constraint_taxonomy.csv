@@ -1,0 +1,9 @@
+constraint_name,metric_key,category,direction,base_limit,unit,is_proxy,availability_in_current_tables,available_in_closed_loop_sweep,available_in_gamma_sensitive_schedules,available_in_gamma_sensitive_candidates,available_in_gamma_tradeoff_results,availability_note
+proxy_rocof_abs_max,rocof_abs_max,dynamic,upper_bound,1.0,Hz/s,true,available,true,false,false,true,Constraint metric is available for Step 5E evaluation.
+proxy_frequency_nadir,nadir,dynamic,lower_bound,49.5,Hz,true,available,true,false,false,true,Constraint metric is available for Step 5E evaluation.
+proxy_voltage_deviation,max_voltage_dev,dynamic,upper_bound,0.1,pu,true,available,true,false,false,true,Constraint metric is available for Step 5E evaluation.
+proxy_frequency_settling_time,settling_time_freq,dynamic,upper_bound,2.0,s,true,available,true,false,false,true,Constraint metric is available for Step 5E evaluation.
+proxy_J_effort,J,action_effort,upper_bound,0.2,,true,available,true,true,true,true,Constraint metric is available for Step 5E evaluation.
+proxy_D_effort,D,action_effort,upper_bound,8.0,,true,available,true,true,true,true,Constraint metric is available for Step 5E evaluation.
+proxy_delta_J_abs,delta_J_abs,unavailable,upper_bound,0.1,,true,unavailable,false,false,false,false,Delta action-jump proxy is unavailable in current tables.
+proxy_delta_D_abs,delta_D_abs,unavailable,upper_bound,4.0,,true,unavailable,false,false,false,false,Delta action-jump proxy is unavailable in current tables.
