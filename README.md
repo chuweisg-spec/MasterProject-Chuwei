@@ -1,33 +1,43 @@
 # MasterProject-Chuwei
 
-Reduced-order, offline, proxy-safety-factor-aware VSM inertia–damping scheduling study for low-inertia grid dynamics.
+Reduced-order, offline, proxy-safety-factor-aware Virtual Synchronous Machine (VSM) inertia–damping scheduling study for low-inertia grid dynamics.
 
-## Overview
+This repository supports the master project report:
 
-This repository contains MATLAB/Simulink and Python code for a master project on Virtual Synchronous Machine (VSM) parameter scheduling under weak-grid and disturbance scenarios. The project evaluates a finite set of virtual inertia-like (`J`) and damping (`D`) candidates in a reduced-order VSM model, then studies how a proxy-safety or conservativeness factor (`gamma`) changes offline action selection and the resulting frequency-performance / effort-proxy trade-off.
+> **Action-Mediated Performance–Effort Trade-offs in γ-Aware VSM Inertia–Damping Scheduling: A Reduced-Order Offline Proxy-Audited Study**
 
-The intended framing is deliberately narrow:
+## Project scope
+
+This repository contains MATLAB/Simulink and Python code for evaluating finite-grid VSM inertia-like (`J`) and damping (`D`) candidates under weak-grid and disturbance scenarios. The project then studies how an explicit proxy-safety / conservativeness factor (`gamma`) changes offline action selection and the resulting frequency-performance / effort-proxy trade-off.
+
+The framing is deliberately narrow:
 
 - this is a reduced-order simulation and analysis framework;
 - `gamma` is used in offline candidate selection and proxy evaluation;
-- the work studies proxy-dependent trade-offs, not certified hardware safety;
+- `gamma` is **not** a physical plant input;
+- the work studies proxy-dependent performance–effort trade-offs, not certified hardware safety;
 - the surrogate models are offline robustness checks, not deployment-ready AI controllers.
 
 ## Research question
 
 How does an explicit proxy-safety / conservativeness factor `gamma` affect offline VSM `J/D` scheduling, and what trade-off appears between frequency-dynamic performance and reduced-order effort/proxy metrics?
 
-## What this repository does
+## Submission source-of-truth
 
-The project pipeline is organized around seven tasks:
+For the submitted report version, use the following paths as the source of truth.
 
-1. Build or use a minimal reduced-order VSM Simulink model.
-2. Run closed-loop fixed-`J/D` sweeps across grid-strength and disturbance scenarios.
-3. Compute dynamic metrics such as RoCoF, frequency nadir, settling time, voltage deviation, and steady-state error.
-4. Apply `gamma`-sensitive offline selectors to already-computed `J/D` candidates.
-5. Evaluate action-mediated trade-offs and gamma ablations using existing sweep metrics.
-6. Run bounded offline surrogate checks with lightweight scikit-learn models.
-7. Generate paper-facing figures and audit artifacts from canonical CSV/JSON evidence.
+| Role | Path | Notes |
+|---|---|---|
+| Reduced-order Simulink model | `Phase2/phase2_min_vsm.slx` | Minimal VSM plant used for the fixed-`J/D` sweep. |
+| MATLAB setup/build scripts | `Phase2/Phase2_01_init.m`, `Phase2/phase2_02_build.m` | Initialise parameters and build/refresh the Simulink model. |
+| Full local recheck output | `Phase2/results/local_gamma_recheck_split_v2/` | Output of `rerun_gamma_recheck_split.ps1`; includes the 192-case fixed-`J/D` sweep and downstream gamma analysis artifacts. |
+| Paper-facing canonical CSV evidence | `Phase2/results/summary/gamma_final/` | Default input folder used by the final paper-figure generation script. Treat this as the frozen paper-facing CSV evidence unless intentionally freezing a newer result set. |
+| Final paper figures and figure audit | `Phase2/results/figures/paper_gamma_final/` | Contains final figures, `figure_manifest.csv`, `figure_data_audit.md`, and caption notes. |
+| Claim/evidence boundary files | `Phase2/results/local_gamma_recheck_split_v2/final_claim_evidence_matrix.md`, `Phase2/results/local_gamma_recheck_split_v2/result_boundaries.md` | Used to keep report claims tied to generated evidence and explicit limitations. |
+| Main paper materials | `paper/manuscript/` | LaTeX manuscript materials, tables, and report-facing assets where present. |
+| Cleanup audit helper | `tools/cleanup_for_paper.py` | Dry-run cleanup helper for identifying deprecated or non-paper-facing artifacts. |
+
+Important distinction: `Phase2/results/local_gamma_recheck_split_v2/` is the reproducible local recheck output folder, while `Phase2/results/summary/gamma_final/` is the default paper-facing evidence folder used by the final figure-generation script. Do not overwrite either folder unless the intention is to rerun and refreeze the report evidence.
 
 ## Repository structure
 
@@ -56,7 +66,7 @@ MasterProject-Chuwei/
 │   ├── tests/
 │   └── results/
 │       ├── local_gamma_recheck_split_v2/
-│       ├── summary/
+│       ├── summary/gamma_final/
 │       └── figures/paper_gamma_final/
 ├── paper/
 │   └── manuscript/
@@ -124,7 +134,7 @@ The default sampled `gamma` values are:
 1.0, 1.1, 1.25, 1.5, 2.0
 ```
 
-`gamma = 1.0` represents no additional tightening. Higher `gamma` values tighten internal proxy constraints or shift selector preference toward lower-risk/lower-effort candidates, depending on the selector variant.
+`gamma = 1.0` represents no additional tightening in the gamma-dependent components of each selector. Higher `gamma` values tighten internal proxy constraints or shift selector preference toward lower-risk/lower-effort candidates, depending on the selector variant.
 
 The default selector variants are:
 
@@ -132,7 +142,7 @@ The default selector variants are:
 - `gamma_effort_budget`
 - `gamma_pareto_preference`
 
-Important interpretation boundary: `gamma` is **not** a physical plant input. It affects dynamic response only when it changes the selected `J/D` action.
+Important interpretation boundary: `gamma` affects dynamic response only when it changes the selected `J/D` action.
 
 ## Main evidence boundary
 
@@ -165,7 +175,7 @@ The code imports common scientific Python packages, including:
 - `matplotlib`
 - `scikit-learn`
 
-A pinned `requirements.txt` is not assumed here. Create a local virtual environment and install the packages required by the scripts you plan to run.
+A pinned `requirements.txt` is not included. Create a local virtual environment and install the packages required by the scripts you plan to run.
 
 Example:
 
@@ -178,16 +188,20 @@ python -m pip install numpy pandas matplotlib scikit-learn pytest
 
 MATLAB Engine installation depends on the local MATLAB installation. Configure it according to your installed MATLAB version before running scripts that start MATLAB from Python.
 
-## Quick start
+## Reproduction steps
 
-### 1. Clone the repository
+### Mode A: full local simulation and gamma recheck
+
+Use this mode when you want to rebuild the model, rerun the fixed-`J/D` sweep, and regenerate the main gamma-analysis artifacts locally.
+
+1. Clone the repository.
 
 ```powershell
 git clone https://github.com/chuweisg-spec/MasterProject-Chuwei.git
 cd MasterProject-Chuwei
 ```
 
-### 2. Create a Python environment
+2. Create a Python environment.
 
 ```powershell
 python -m venv .venv
@@ -196,9 +210,9 @@ python -m pip install --upgrade pip
 python -m pip install numpy pandas matplotlib scikit-learn pytest
 ```
 
-### 3. Build or refresh the Simulink model
+3. Build or refresh the Simulink model.
 
-From MATLAB, run:
+From MATLAB:
 
 ```matlab
 cd Phase2
@@ -214,7 +228,7 @@ matlab -batch "cd('Phase2'); Phase2_01_init; phase2_02_build"
 
 This creates or refreshes `Phase2/phase2_min_vsm.slx`.
 
-### 4. Run Python tests
+4. Run tests.
 
 ```powershell
 python -m pytest -q
@@ -222,7 +236,7 @@ python -m pytest -q
 
 Some tests or workflows may require MATLAB/Simulink and MATLAB Engine. Pure-Python analysis tests can be run without MATLAB if they only use existing CSV artifacts.
 
-### 5. Dry-run the fixed-J/D sweep plan
+5. Dry-run the fixed-`J/D` sweep plan.
 
 ```powershell
 python Phase2\experiments\run_closed_loop_jd_sweep.py --dry-run
@@ -230,7 +244,7 @@ python Phase2\experiments\run_closed_loop_jd_sweep.py --dry-run
 
 This prints the planned simulation cases without starting MATLAB.
 
-### 6. Run the full local gamma recheck workflow
+6. Run the full local gamma recheck workflow.
 
 ```powershell
 .\rerun_gamma_recheck_split.ps1
@@ -257,7 +271,24 @@ The workflow:
 
 Warning: the PowerShell workflow removes the existing output folder before writing fresh results. Copy important outputs elsewhere before rerunning it.
 
-## Running analysis from existing CSV evidence only
+### Mode B: regenerate paper-facing figures from frozen CSV evidence only
+
+Use this mode when the required CSV artifacts already exist and you only want to regenerate the paper-facing figures, figure manifest, and figure audit. This mode is Python-only and should not run MATLAB/Simulink.
+
+```powershell
+python Phase2\experiments\generate_gamma_paper_figures.py `
+  --evidence-dir Phase2\results\summary\gamma_final `
+  --figures-dir Phase2\results\figures\paper_gamma_final
+```
+
+If no arguments are provided, the script defaults to:
+
+```text
+Evidence input: Phase2/results/summary/gamma_final/
+Figure output:  Phase2/results/figures/paper_gamma_final/
+```
+
+## Analysis scripts and generated artifacts
 
 Several scripts are pure Python and use existing result tables. These do **not** rerun MATLAB/Simulink when the required CSV inputs are already present.
 
@@ -268,7 +299,30 @@ python Phase2\experiments\analyze_gamma_relationships.py
 python Phase2\experiments\generate_gamma_paper_figures.py
 ```
 
-These scripts are useful for regenerating paper-facing tables, relationship diagnostics, and figures from canonical evidence.
+These scripts regenerate paper-facing schedules, relationship diagnostics, tables, figures, manifests, and audit files from existing CSV evidence.
+
+## Figure and table generation map
+
+| Paper artifact or evidence output | Generation script | Main input evidence | Main output location |
+|---|---|---|---|
+| Fixed-`J/D` sweep summary and best-parameter tables | `Phase2/experiments/run_closed_loop_jd_sweep.py` or `rerun_gamma_recheck_split.ps1` | Simulink model and SCR/disturbance/`J/D` grid | `Phase2/results/local_gamma_recheck_split_v2/closed_loop_jd_sweep_summary.csv`, `closed_loop_jd_sweep_best_params.csv` |
+| Gamma-sensitive schedule tables | `Phase2/experiments/generate_gamma_sensitive_schedules.py` | `closed_loop_jd_sweep_summary.csv` | `gamma_sensitive_schedules.csv`, `gamma_sensitive_schedule_candidates.csv`, schedule summary CSVs |
+| Gamma trade-off and ablation tables | `Phase2/experiments/evaluate_gamma_sensitive_tradeoff.py` | Gamma schedules, candidates, fixed-sweep summary | `gamma_tradeoff_evaluated_results.csv`, `gamma_tradeoff_pairwise_vs_gamma1.csv`, selector/gamma summary CSVs |
+| Relationship, proxy, regime, threshold, and claim-boundary diagnostics | `Phase2/experiments/analyze_gamma_relationships.py` | Trade-off outputs and existing physical/surrogate evidence | `gamma_relationship_key_findings.md`, `final_claim_evidence_matrix.md`, `final_storyline.md`, `result_boundaries.md` |
+| Main and appendix figures | `Phase2/experiments/generate_gamma_paper_figures.py` | `Phase2/results/summary/gamma_final/*.csv` by default | `Phase2/results/figures/paper_gamma_final/*.png` |
+| Figure manifest and figure data audit | `Phase2/experiments/generate_gamma_paper_figures.py` | Same as figure generation | `figure_manifest.csv`, `figure_data_audit.md`, `figure_caption_notes.md` |
+
+The final figure-generation script maps the main report figures to the following source CSVs:
+
+| Figure file | Source CSV evidence | Claim boundary |
+|---|---|---|
+| `fig1_framework_gamma_selector_not_plant.png` | Conceptual schematic; no numeric CSV source | `gamma` is selector/evaluation-layer logic, not plant dynamics. |
+| `fig2_gamma_action_mediation_ablation.png` | `gamma_tradeoff_pairwise_vs_gamma1.csv` | Action-mediated dynamic changes, not formal causal proof or hardware safety. |
+| `fig3_dynamic_only_gamma_trends.png` | `gamma_dynamic_only_summary_by_selector_gamma.csv`, `gamma_dynamic_only_evaluated_results.csv` | Dynamic-only/frequency-only worsening under sampled gamma schedules; no hardware claim. |
+| `fig4_proxy_category_support_matrix.png` | `gamma_proxy_category_relationship_summary.csv`, `physical_proxy_tradeoff_support_matrix.csv` | RMS/energy proxies support the effort-side pattern; peak proxies are caveats. |
+| `fig5_regime_direct_delta_heatmaps.png` | `gamma_dynamic_only_pairwise_vs_gamma1.csv` | SCR/disturbance endpoint sensitivity, not physical risk probability. |
+
+Appendix figures are generated by the same figure script from the source CSVs documented in `Phase2/results/figures/paper_gamma_final/figure_data_audit.md`.
 
 ## Important output files
 
@@ -283,6 +337,7 @@ Phase2/results/local_gamma_recheck_split_v2/gamma_relationship_key_findings.md
 Phase2/results/local_gamma_recheck_split_v2/final_claim_evidence_matrix.md
 Phase2/results/local_gamma_recheck_split_v2/final_storyline.md
 Phase2/results/local_gamma_recheck_split_v2/result_boundaries.md
+Phase2/results/figures/paper_gamma_final/figure_manifest.csv
 Phase2/results/figures/paper_gamma_final/figure_data_audit.md
 ```
 
@@ -316,13 +371,40 @@ python tools\cleanup_for_paper.py --dry-run
 
 The default mode is a dry run. It writes a cleanup manifest and report but does not delete files. Use `--execute` only after reviewing the manifest.
 
+## Submission version marker
+
+The intended submission snapshot should be marked with the Git tag:
+
+```text
+submitted-report-v1
+```
+
+Recommended local commands after the final README/report evidence is frozen:
+
+```powershell
+git status
+git tag -a submitted-report-v1 -m "Submitted report evidence snapshot"
+git push origin submitted-report-v1
+```
+
+If the tag already exists and should be moved, do not force-update it without recording why the submitted evidence snapshot changed.
+
 ## Reproducibility notes
 
 - Full simulation requires a local MATLAB/Simulink installation and MATLAB Engine for Python.
 - The Python-only analysis scripts are designed to work from existing CSV/JSON evidence and should not mutate input CSV files.
 - Simulation results can depend on local MATLAB/Simulink version, solver settings, and MATLAB Engine configuration.
+- The reduced-order model is intended for diagnostic comparison of finite `J/D` candidates, not hardware-level deployment validation.
+- Do not use the proxy evidence to claim converter-current safety, thermal safety, DC-link safety, grid-code compliance, or online certified control.
 
+## Suggested repository description
+
+Use the following GitHub repository description:
+
+```text
+Reduced-order offline proxy-audited VSM inertia–damping scheduling study for gamma-aware performance–effort trade-offs.
+```
 
 ## License
 
-No license text is included in this README. Add a `LICENSE` file before distributing or reusing the repository beyond the project context.
+No license text is included in this repository. Add a `LICENSE` file before distributing or reusing the repository beyond the project context.
